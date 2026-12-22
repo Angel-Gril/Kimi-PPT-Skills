@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="196" viewBox="0 0 846 196" role="img" aria-label="Kimi-PPT-Skills Sakura Banner">
+  <defs>
+    <pattern id="rgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#2D233D" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="rwash" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221B2E"/>
+      <stop offset="60%" stop-color="#191422"/>
+      <stop offset="100%" stop-color="#2C223B"/>
+    </linearGradient>
+    <linearGradient id="rtitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF8EB3"/>
+      <stop offset="100%" stop-color="#86CFFF"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="840" height="190" rx="18" fill="#110D18" opacity="0.55"/>
+  <rect x="1" y="1" width="842" height="192" rx="18" fill="url(#rwash)" stroke="#48365E" stroke-width="1.8"/>
+  <rect x="2" y="2" width="840" height="190" rx="17" fill="url(#rgrid)" opacity="0.72"/>
+  <rect x="12" y="12" width="820" height="170" rx="13" fill="none" stroke="#8A567C" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.6"/>
+
+  <!-- Sakura branch corner decoration -->
+  <path d="M 656 14 Q 726 42 794 28 Q 814 24 832 36" fill="none" stroke="#8A567C" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <g transform="translate(698.0,28.0)" opacity="0.92"><ellipse cx="0" cy="-8.6" rx="4.8" ry="7.9" fill="#FF8EB3" transform="rotate(0)"/><ellipse cx="0" cy="-8.6" rx="4.8" ry="7.9" fill="#FF8EB3" transform="rotate(72)"/><ellipse cx="0" cy="-8.6" rx="4.8" ry="7.9" fill="#FF8EB3" transform="rotate(144)"/><ellipse cx="0" cy="-8.6" rx="4.8" ry="7.9" fill="#FF8EB3" transform="rotate(216)"/><ellipse cx="0" cy="-8.6" rx="4.8" ry="7.9" fill="#FF8EB3" transform="rotate(288)"/><circle cx="0" cy="0" r="3.1" fill="#FFD080"/></g>
+  <g transform="translate(752.0,36.0)" opacity="0.88"><ellipse cx="0" cy="-7.0" rx="4.0" ry="6.5" fill="#FFB7C5" transform="rotate(0)"/><ellipse cx="0" cy="-7.0" rx="4.0" ry="6.5" fill="#FFB7C5" transform="rotate(72)"/><ellipse cx="0" cy="-7.0" rx="4.0" ry="6.5" fill="#FFB7C5" transform="rotate(144)"/><ellipse cx="0" cy="-7.0" rx="4.0" ry="6.5" fill="#FFB7C5" transform="rotate(216)"/><ellipse cx="0" cy="-7.0" rx="4.0" ry="6.5" fill="#FFB7C5" transform="rotate(288)"/><circle cx="0" cy="0" r="2.5" fill="#FF8EB3"/></g>
+  <g transform="translate(802.0,28.0)" opacity="0.86"><ellipse cx="0" cy="-7.8" rx="4.4" ry="7.2" fill="#FF8EB3" transform="rotate(0)"/><ellipse cx="0" cy="-7.8" rx="4.4" ry="7.2" fill="#FF8EB3" transform="rotate(72)"/><ellipse cx="0" cy="-7.8" rx="4.4" ry="7.2" fill="#FF8EB3" transform="rotate(144)"/><ellipse cx="0" cy="-7.8" rx="4.4" ry="7.2" fill="#FF8EB3" transform="rotate(216)"/><ellipse cx="0" cy="-7.8" rx="4.4" ry="7.2" fill="#FF8EB3" transform="rotate(288)"/><circle cx="0" cy="0" r="2.8" fill="#FFD080"/></g>
+  <g transform="translate(776.0,152.0)" opacity="0.65"><ellipse cx="0" cy="-10.1" rx="5.7" ry="9.4" fill="#FFB7C5" transform="rotate(0)"/><ellipse cx="0" cy="-10.1" rx="5.7" ry="9.4" fill="#FFB7C5" transform="rotate(72)"/><ellipse cx="0" cy="-10.1" rx="5.7" ry="9.4" fill="#FFB7C5" transform="rotate(144)"/><ellipse cx="0" cy="-10.1" rx="5.7" ry="9.4" fill="#FFB7C5" transform="rotate(216)"/><ellipse cx="0" cy="-10.1" rx="5.7" ry="9.4" fill="#FFB7C5" transform="rotate(288)"/><circle cx="0" cy="0" r="3.6" fill="#FFD080"/></g>
+  <g transform="translate(808.0,132.0)" opacity="0.72"><ellipse cx="0" cy="-6.6" rx="3.7" ry="6.1" fill="#FF8EB3" transform="rotate(0)"/><ellipse cx="0" cy="-6.6" rx="3.7" ry="6.1" fill="#FF8EB3" transform="rotate(72)"/><ellipse cx="0" cy="-6.6" rx="3.7" ry="6.1" fill="#FF8EB3" transform="rotate(144)"/><ellipse cx="0" cy="-6.6" rx="3.7" ry="6.1" fill="#FF8EB3" transform="rotate(216)"/><ellipse cx="0" cy="-6.6" rx="3.7" ry="6.1" fill="#FF8EB3" transform="rotate(288)"/><circle cx="0" cy="0" r="2.4" fill="#FF8EB3"/></g>
+
+  <!-- Top kicker pill -->
+  <rect x="42" y="28" width="246" height="22" rx="11" fill="#221B2E" stroke="#48365E" stroke-width="1.2"/>
+  <circle cx="56" cy="39" r="3.8" fill="#FF8EB3"/>
+  <text x="68" y="42.8" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#BA9FB3">ANGEL-GRIL / AI AGENT SKILL</text>
+
+  <!-- Repo Title & Subtitle -->
+  <text x="42" y="92" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="36" font-weight="800" fill="url(#rtitle)">Kimi-PPT-Skills</text>
+  <text x="42" y="122" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="600" fill="#FCECF3">让 AI Coding Agent 创建、编辑、复刻并导出高颜值 PPTD + PPTX 演示文稿</text>
+
+  <!-- Tech & Feature Pills -->
+  <rect x="42.0" y="140" width="92.0" height="25" rx="12.5" fill="#4A2742" stroke="#FF8EB3" stroke-width="1" stroke-opacity="0.45"/><circle cx="55.0" cy="152.5" r="3.2" fill="#FF8EB3"/><text x="93.0" y="156.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FF8EB3">SKILL.md</text><rect x="144.0" y="140" width="109.6" height="25" rx="12.5" fill="#1E344A" stroke="#86CFFF" stroke-width="1" stroke-opacity="0.45"/><circle cx="157.0" cy="152.5" r="3.2" fill="#86CFFF"/><text x="203.8" y="156.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#86CFFF">PPTD + PPTX</text><rect x="263.6" y="140" width="117.2" height="25" rx="12.5" fill="#1E3A34" stroke="#7AE0BC" stroke-width="1" stroke-opacity="0.45"/><circle cx="276.6" cy="152.5" r="3.2" fill="#7AE0BC"/><text x="327.2" y="156.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#7AE0BC">Local Editor</text><rect x="390.8" y="140" width="102.0" height="25" rx="12.5" fill="#3D3024" stroke="#FFD080" stroke-width="1" stroke-opacity="0.45"/><circle cx="403.8" cy="152.5" r="3.2" fill="#FFD080"/><text x="446.8" y="156.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFD080">Node &gt;= 18</text>
+</svg>
