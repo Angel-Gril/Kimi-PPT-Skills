@@ -1,9 +1,22 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-banner-dark.svg">
+    <img src="./assets/sakura-banner-light.svg" alt="Kimi-PPT-Skills Sakura Banner" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <b>简体中文</b> · <a href="README_EN.md">English</a>
+</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/open-kimi-ppt-skills"><img src="https://img.shields.io/npm/v/open-kimi-ppt-skills?style=flat-square&color=F06292&labelColor=FFF0F5" alt="npm version"></a>
+  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/node-%3E%3D18-6BB8F6?style=flat-square&labelColor=E5F4FF" alt="node"></a>
+  <a href="https://github.com/Angel-Gril/Kimi-PPT-Skills/stargazers"><img src="https://img.shields.io/github/stars/Angel-Gril/Kimi-PPT-Skills?style=flat-square&color=F0B156&labelColor=FFF4DF" alt="GitHub stars"></a>
+  <a href="https://github.com/Angel-Gril/Kimi-PPT-Skills/network/members"><img src="https://img.shields.io/github/forks/Angel-Gril/Kimi-PPT-Skills?style=flat-square&color=5DC2A0&labelColor=E4F8F0" alt="GitHub forks"></a>
+</p>
+
 # open-kimi-ppt-skills
-
-[简体中文](README.md) | [English](README_EN.md)
-
-[![npm version](https://img.shields.io/npm/v/open-kimi-ppt-skills)](https://www.npmjs.com/package/open-kimi-ppt-skills)
-[![node](https://img.shields.io/badge/node-%3E%3D18-brightgreen)](https://nodejs.org)
 
 逆向 Kimi Slides 实现的非官方演示文稿 Skill：让 AI Coding Agent 能够创建、编辑、复刻、读取并导出 PPT/PPTX。**每次生成默认同时交付两份成果：可继续编辑的 PPTD 项目和开箱即用的 PPTX 成品**（自动嵌入字体、写入淡入淡出翻页切换），支持页内元素动画与[预设主题](theme.md)，并提供本地在线 PPTD 编辑器随时手动导出。支持 Codex、Claude Code、Cursor、WorkBuddy 等任何兼容 SKILL.md 规范的 Agent。
 
@@ -308,3 +321,15 @@ npm run pack:check
 ## 声明
 
 Kimi、Kimi Slides 及相关商标归其权利人所有。
+
+## Star History
+
+<p align="center">
+  <a href="https://www.star-history.com/#Angel-Gril/Kimi-PPT-Skills&Date">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Angel-Gril/Kimi-PPT-Skills&type=Date&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Angel-Gril/Kimi-PPT-Skills&type=Date" />
+      <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Angel-Gril/Kimi-PPT-Skills&type=Date" width="100%" />
+    </picture>
+  </a>
+</p>
